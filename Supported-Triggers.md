@@ -25,9 +25,13 @@ The tier is what a triggered ability gets. A [feature line](Feature-Triggers) yo
 | `DIES` | prompts on the stack | A creature dies: a monster at 0 Stamina, a hero at the negative of their winded value |
 | `CONDITION_GAIN` | prompts on the stack | A creature gains a condition, or an effect that ends on a save or at turn end |
 | `EFFECT_ENDS` | prompts on the stack | A named effect ends on a creature |
-| `GRAB_ENDS` | prompts on the stack | A grab the creature holds is broken (Combat Tools grabs) |
+| `GRAB_ENDS` | prompts on the stack | A grab ends: on the watched creature, or, for a grab it holds, on the creature it had (Combat Tools grabs) |
 | `SAVING_THROW` | chat reminder | A saving throw is made, succeeds or fails |
 | `SPENDS_RECOVERY` | chat reminder | A creature spends a Recovery |
+| `GAINS_TEMP_STAMINA` | chat reminder | A creature gains temporary Stamina |
+| `GAINS_SURGE` | chat reminder | A hero gains one or more surges |
+| `TELEPORTS` | chat reminder | A creature teleports, by a Combat Tools teleport or by moving with the teleport movement action |
+| `MALICE_SPENT` | chat reminder | The Director spends Malice. The Malice set at the start of combat and cleared at its end does not count |
 | `HERO_TOKEN_EARNED` | chat reminder | The heroes earn a hero token |
 | `MOVES` | chat reminder | A creature moves through another creature's space, arrives adjacent to one, or enters the space where a creature fell (Death Grasp) |
 | `WOULD_TAKE_DAMAGE` | holds the damage | Damage is about to land and something can change it |
@@ -57,6 +61,10 @@ A chat reminder is the floor, not the ceiling. A feature trigger that spends an 
 ## Qualifiers
 
 Most triggers carry conditions on top of the event: "within 5 squares", "with a melee ability", "while winded", "a creature judged by you". The parser turns each one it recognises into a **checked** qualifier that the match has to pass. A phrase it can read but cannot check yet is kept as **shown only**: it appears in the [trigger builder](The-Trigger-Builder) so you can see it, but it does not stop the trigger from firing.
+
+A trigger that names damage types, such as "damage that isn't untyped", never fires on untyped damage.
+
+A turn start trigger can name conditions: "starts their turn while bleeding or weakened" only fires for a creature that has one of them.
 
 ## Scopes
 

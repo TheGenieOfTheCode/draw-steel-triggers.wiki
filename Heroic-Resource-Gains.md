@@ -8,15 +8,19 @@ Triggers looks through every feature and subclass on a hero for sentences that g
 
 Gains only run during a started encounter, and only for heroes in the combat tracker. A defeated hero gains nothing, with one exception: Drama keeps coming, because a Troubadour can still earn it after death.
 
-The events Triggers can watch include taking or dealing damage, becoming winded or dying, forced movement, using an ability, regaining Stamina, and rolling a natural 19 or 20 on a power roll. Some gains also check an extra detail before they fire:
+The events Triggers can watch include taking or dealing damage, becoming winded, dying or dead, forced movement, using an ability, regaining Stamina, gaining a condition, gaining temporary Stamina, gaining a surge, teleporting, the Director spending Malice, and rolling a natural 19 or 20 on a power roll. Some gains also check an extra detail before they fire:
 
 - the attacker or the damaged creature is judged or marked by you
-- the damage is not untyped or holy
+- the damage is not untyped or holy, or is one of the damage types the line names
 - the damage used 1 or more surges, or 3 surges
 - the ability costs Malice
 - the creature is within your line of effect
 - three or more heroes used an ability this turn
 - a hero died
+- a creature took more damage in a single turn than 5 + your level
+- the triggered action used imposes a bane, or halves or reduces damage
+
+A gain line can watch several events at once, such as "you or a creature within 10 squares takes fire damage, or is made frightened". Any one of them grants the gain.
 
 Distances in the text count too. A Conduit's "a creature within 10 squares" only fires when that creature is within 10 squares of the Conduit.
 
@@ -61,11 +65,13 @@ Players see the section for their assigned character, open. The Director sees ev
 
 ## Resources UI Sync
 
-This setting only appears when Draw Steel - Resources UI is active, and it is on by default.
+This setting only appears when Draw Steel - Resources UI is active, and it is on by default. It works while Resources UI's Combat Tracking is on; with Combat Tracking off, Triggers keeps its own count of what has been gained.
 
 When Triggers grants a gain, it finds the matching entry in Resources UI and marks it used, so the player does not claim it a second time there. It works the other way too: if the player already marked that entry used in Resources UI, Triggers does not grant a limited gain again.
 
 Pressing the undo button in Resources UI also takes back the gain Triggers made, message and all.
+
+With Resources UI's Shared Combat Tracking on, Resources UI only resets its used marks each turn and round for heroes a player is assigned. Triggers resets them for the other heroes in the combat, so their once per round gains keep coming.
 
 ## Related Pages
 

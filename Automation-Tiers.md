@@ -14,7 +14,7 @@ There are seven tiers of automation in the module, from least to most invasive t
 | **prompts on the stack** | Goes on the stack without holding up any action. | `TAKES_DAMAGE`, `DIES`, `WINDED_OR_DYING`, `CONDITION_GAIN`, `EFFECT_ENDS`, `GRAB_ENDS`, `STAMINA_BELOW` |
 | **locks the roll**[^1] | The power roll pauses before it is made, so an edge or bane can still change it. | `TARGETED_BY_STRIKE`, `TARGETED_BY_ABILITY`, `MAKES_STRIKE`, `POWER_ROLL` |
 | **holds the damage** | Incoming damage stops before it lands, so it can be halved or blocked. | `WOULD_TAKE_DAMAGE` |
-| **holds the resolution after the roll**[^1][^2] | The roll has already happened; its damage and effect rows lock until post-roll triggers are resolved. | `TARGETED_BY_STRIKE`, `TARGETED_BY_ABILITY` worded post-roll, `POWER_ROLL_RESULT` on a named tier |
+| **holds the resolution after the roll**[^1][^2] | The roll has already happened; its damage and effect rows lock until post-roll triggers are resolved. | `TARGETED_BY_STRIKE`, `TARGETED_BY_ABILITY` worded post-roll, `POWER_ROLL_RESULT` on a named tier, `POWER_ROLL` used after seeing the outcome |
 | **holds the forced movement** | The movement stops before the token moves, so it can be reduced, boosted or redirected. | `FORCE_MOVED`, `FORCE_MOVES` |
 | **holds the turn change** | A creature's activation waits while an ability that can take the turn instead is decided. A use puts the activation back and the chosen creature acts now. | `TURN_START` and `TURN_END` on the turn takers: Hesitation is Weakness, Prescient Grace, Fulfill Your Destiny, Time Loop, Arrestor Cycle, Do Not Hesitate in the Wode and Wode Sickness |
 
@@ -38,7 +38,7 @@ Hover it for the detail, which names each clause, its scope, and if it's yet to 
 
 ## Which tiers need which modules
 
-**Draw Steel: Combat Tools is recommended, not required.** It performs forced movement, so without it the forced movement tier has nothing to hold and those triggers drop to prompting on the stack. It also supplies the state behind a few triggers that key off its own tracking, such as being Marked; those cannot be seen at all without it.
+**Draw Steel: Combat Tools is recommended, not required.** It performs forced movement, so without it the forced movement tier has nothing to hold and those triggers drop to prompting on the stack. It also supplies the state behind a few triggers that key off its own tracking, such as being Marked; those cannot be seen at all without it. Triggers that change the potency of the triggering card's effects, or supply a roll change when used, need Combat Tools 1.2.5 or newer to show and apply the change on the card.
 
 Every tier can also be switched off independently in the [settings](Settings-Reference), which is the dial to reach for if a table finds the holds too intrusive. Turning one off does not disable those triggers, it drops them to prompting instead.
 

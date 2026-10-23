@@ -108,6 +108,34 @@ This is how a module with its own mechanics gets triggers to notice them. It col
 
 **It returns immediately unless the caller is the Primary Director**, the Director that Draw Steel: CTLib names for every Draw Steel module. That is deliberate: one client arbitrates, so dispatching from every client would produce duplicates. Call it on whichever client the event happened on and let the module decide.
 
+## Supplying a roll change when a trigger is used
+
+Some triggered abilities change the roll in a way only their own module knows, decided at the moment they are used. Register a provider for the ability's dsid and Triggers asks it when the trigger is used:
+
+```js
+dst.registerRollModProvider("my-homebrew-ability", async ({ item, actor, messageId, subjectTokenUuid }) => {
+  return { autoTier: 3 };
+});
+```
+
+An ability with a provider holds the result of the triggering roll, like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When the hold resolves, Triggers calls the provider on the Primary Director's client with the used item, its owner, the triggering message's id and the token the trigger answered, if it answered one. Return `null` to change nothing.
+
+| Field | Does |
+|---|---|
+| `diceTotal`, `dice` | A new base roll: the natural total, and optionally the dice that make it up |
+| `autoTier` | An automatic tier outcome, 1 to 3 |
+| `edges`, `banes`, `negateBane` | Edges or banes to add, or one bane to remove |
+| `bonus` | A flat bonus to the total |
+| `tierShift` | Moves the tier up or down |
+
+With Combat Tools 1.2.5 or newer, `diceTotal` and `autoTier` are added to the card as Combat Tools modifiers, so every other modifier and anything else that changes the tier still applies. A new base roll replaces the dice; an automatic tier outcome leaves them alone. When either is returned, the other fields are ignored. Without Combat Tools, and for the other fields, Triggers overrides the target's result directly.
+
+| Call | Does |
+|---|---|
+| `registerRollModProvider(dsid, provider)` | Adds the provider for that dsid, or replaces it |
+| `unregisterRollModProvider(dsid)` | Removes it |
+| `estimateRollModTier({ messageId, targetKey, rollMod })` | The tier a roll change would give on that message, for showing an estimate before it is used. `targetKey` is the target's token uuid with each `.` written as `__`, and defaults to the first target |
+
 ## Triggered action state
 
 | Call | Does |

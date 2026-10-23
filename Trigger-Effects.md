@@ -113,6 +113,26 @@ These change the triggering power roll, usually an edge or a bane. They need the
 | Word of Guidance | *class or origin* | POWER_ROLL | The target makes an ability roll for a damage-dealing ability. |
 | Word of Judgment | *class or origin* | WOULD_TAKE_DAMAGE | The target would take damage from an ability that uses a power roll. |
 
+### After seeing the outcome
+
+A trigger whose effect says it is used after seeing the outcome of the roll does not lock the roll. The roll is made and its result is held instead, so the owner decides with the result in front of them.
+
+### Roll changes supplied on use
+
+Another module can supply the roll change for one of its own triggered abilities at the moment it is used, such as a new base roll or an automatic tier outcome. The trigger holds the result like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When it is used, the change lands on the card as a modifier for the targets it affects: a new base roll replaces the dice total, and an automatic tier outcome sets the tier while leaving the dice alone. Anything else that shifts the tier still applies on top. This needs Draw Steel: Combat Tools 1.2.5 or newer.
+
+## Potency changing
+
+Some triggers lower or raise the potency of the effects that come with the triggering damage, worded like "the potency of one effect associated with the damage is reduced by 1". Triggers reads that as **Change the Potency** and applies it as the held damage, or the held result of a strike, resolves.
+
+- The change lands on the triggering card as a potency modifier for that target, so Combat Tools shows it on the effect and checks the new potency.
+- A trigger that changes one effect asks its owner which one, when the card has more than one with a potency. A trigger that changes every effect needs no choice.
+- When the change is worded as part of spending the trigger's heroic resource, it only happens if the spend was paid.
+
+The same goes for lines that change the potency of an ability as it is used, such as Blunted Will from the Censor's Judgement, Face the Storm and Null Field's Synaptic Break, and for lines that change the potency of effects aimed at a creature, such as Corven and Raden Growing Ferocity, Heat Drain and the Mummy Lord's Accursed Slam. The change lands on that ability's card for the creatures it affects. A line with no action applies on its own as the card is posted, and a triggered action applies when it is used from the stack.
+
+This needs Draw Steel: Combat Tools 1.2.5 or newer.
+
 ## Redirects
 
 Eighteen abilities move a strike from one target to another. Five modes:

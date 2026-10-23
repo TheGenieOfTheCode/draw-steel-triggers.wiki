@@ -20,7 +20,7 @@ The window has three tabs: **Trigger**, **Impact** and **Configuration**.
 
 Each clause gets a row showing its Event, Scope and Range. A trigger that says "or" usually has two clauses. Click a row to expand it, use **+** to add a clause, or use the row's menu to duplicate or remove one.
 
-- **Event** is what happens, such as Takes Damage or Force Moved. The list is grouped into Common, Rare and Bespoke, and a short description sits under it.
+- **Event** is what happens, such as Takes Damage or Force Moved. The list is grouped into Common, Rare and Bespoke, and a short description sits under it saying what the event does and whether Triggers watches for it. Every event the parser can read is in the list, including Gains Temp Stamina, Gains Surge, Teleports, Malice Spent, Stamina Below and Grab Ends. Bespoke keeps only Mechanism, Narrative and Unknown.
 - **Scope** is who it must happen to, seen from the owner's side: Self, Target, Ally, Enemy, Any, Self Or Ally and a few rarer choices.
 - **Range** is how close the triggering creature must be to the owner:
   - **Ability distance** uses the range printed on the ability, such as Melee 1.
@@ -57,6 +57,7 @@ The impacts include:
 - **Halve the Strike's Damage**, **Redirect the Strike** and **Change the Roll** (edges, banes, a bonus or a tier shift).
 - **Change the Forced Movement**: further, less, taken over by the owner, a push turned into a slide or pull, and more.
 - **Shorten the Fall**, **Land Safely** and **Stop the Fall**.
+- **Change the Potency** of the triggering card's effects for the target, on one effect picked when it lands or on every potency effect, optionally only when the trigger's heroic resource spend is paid. Draw Steel: Combat Tools 1.2.5 or newer shows it on the card and checks it.
 - **Damage Bonus**, **Change the Damage Type**, **Mark the Victim**, **Mark Whoever Dealt It** and **Take the Turn**.
 
 Rows marked for the whole trigger, such as **Resource Cost** or **Use Up a Consumable**, are read from the item and changed elsewhere. A heroic resource gain sets its amount here, under **Gain Heroic Resource**.

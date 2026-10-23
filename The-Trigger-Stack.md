@@ -22,7 +22,7 @@ New entries slide in one at a time, and resolved ones slide out, so you can see 
 
 ## What a trigger does
 
-Chips under an entry say what using it would do, before you choose. A gold chip is something the trigger itself does, such as **Holds Damage**, **Half Damage** or **Power Roll**. A purple chip with a wand is an effect Combat Tools applies when the trigger is used, such as a push with its distance or damage with its amount. A monster's free strike shows its damage, multiplied for a minion group. A dashed **Manual** chip means the effect needs reading; click it to open the ability.
+Chips under an entry say what using it would do, before you choose. A gold chip is something the trigger itself does, such as **Holds Damage**, **Half Damage**, **Power Roll** or **Changes the roll**. A purple chip with a wand is an effect Combat Tools applies when the trigger is used, such as a push with its distance or damage with its amount. A monster's free strike shows its damage, multiplied for a minion group. A dashed **Manual** chip means the effect needs reading; click it to open the ability.
 
 ## Held things sit under their holders
 
@@ -86,9 +86,13 @@ Snoozing stops a trigger being offered for a while, without turning it off for g
 
 **From a stack entry.** The bell at the end of an entry's title snoozes that trigger. The entry stays where it is, so you still answer it; it just isn't offered again until the snooze ends. On a minion group, the bell snoozes it for every minion in the group. Press the bell again to wake it.
 
-**From the triggers list.** **Toggle Triggers List** opens **Triggers on Hand** beside the stack, listing every trigger the module checks for each creature in the fight. Each trigger has a bell, each creature has a bell that snoozes all of its triggers, and the bell at the top snoozes everything for you. Click a trigger's name to open it.
+**From the triggers list.** **Toggle Triggers List** opens **Triggers on Hand** beside the stack, listing every trigger that can fire for each creature in the fight. Each trigger has a bell, each creature has a bell that snoozes all of its triggers, and the bell at the top snoozes everything for you. Click a trigger's name to open it.
 
-Every bell asks how long: until the start or end of that creature's next turn, the end of this round, the end of the encounter, 10 or 30 minutes, or until you turn it back on.
+The list leaves out triggers that can never fire: events Triggers does not watch yet, triggers it could not read, and feature lines too unclear to match. Chat reminder triggers stay, because snoozing one silences its reminder.
+
+**Parts of a trigger.** A trigger with more than one part that can fire lists each part under it, with its own bell. Snoozing a part stops only that part: a trigger that fires on both turn start and forced movement can be snoozed for turn start and still come up when the creature is pushed. A part's bell only ever sets or clears that part's own snooze, never the creature's bell or the bell at the top.
+
+Every bell, part bells included, asks how long: until the start or end of that creature's next turn, the end of this round, the end of the encounter, 10 or 30 minutes, or until you turn it back on.
 
 The list's filter matches names by default. Put words in 'single quotes' to search trigger text, and in "double quotes" to search what the trigger does.
 

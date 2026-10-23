@@ -21,9 +21,11 @@ Trigger lines in features and in other abilities' text can be marked **Later** w
 
 Some abilities are too specific to parse generally, so they are described by hand in the module's special-case list. They work, but only for that ability, and the event exists nowhere else:
 
-`NARRATIVE`, `TEST_FAILED`, `MARKED`, `RESOURCE_GAIN`, `MECHANISM`
+`NARRATIVE`, `MECHANISM`
 
-Two more one-off events, `GRAB_ENDS` and `STAMINA_BELOW`, are now detected: a grab the watched creature holds being broken, and Stamina dropping below a fixed number.
+`TEST_FAILED`, `MARKED` and `RESOURCE_GAIN` are read from trigger text now and offered in the trigger builder, but nothing watches for them in general yet, so a trigger read with one shows **Not automated yet**.
+
+`GRAB_ENDS` and `STAMINA_BELOW` are read from trigger text and detected: a grab ending, and Stamina dropping below a fixed number.
 
 `POWER_ROLL_RESULT` has also left this page. A trigger that names an outcome, such as "obtains a tier 1 outcome", is now watched on both sides of the roll and reaches the stack: see [Supported Triggers](Supported-Triggers).
 

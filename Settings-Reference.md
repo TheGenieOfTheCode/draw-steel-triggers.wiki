@@ -70,7 +70,7 @@ This page is generated from the module's code, so it always matches the version 
 | Setting | Default | Scope | What it does |
 |---|---|---|---|
 | **Heroic Resource Gains** | Gain automatically | World | Heroic resource gains written in each hero's features, such as a Fury taking damage. Gain them automatically, or offer each one on the Trigger Stack for the player to use or decline. |
-| **Resources UI Sync** | On | World | Mark each gain as used in Draw Steel - Resources UI, and let its undo button take a gain back. |
+| **Resources UI Sync** | On | World | Mark each gain as used in Draw Steel - Resources UI, and let its undo button take a gain back. Works while Resources UI's combat tracking is on. |
 | **Resource Gains in the Trigger List** | On | Client | List each hero's heroic resource gains in the Trigger Stack's trigger list, so you can snooze them like any other trigger. |
 
 ## Debug

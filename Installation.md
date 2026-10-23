@@ -12,7 +12,7 @@ Foundry will not let the module enable without all three, and offers to install 
 
 ## Recommended
 
-**Draw Steel: Combat Tools** 1.2.4 or newer is relied upon to actually perform forced movement, so it unlocks the forced movement tier of events.
+**Draw Steel: Combat Tools** 1.2.5 or newer is relied upon to actually perform forced movement, so it unlocks the forced movement tier of events. It also shows the roll changes and potency changes triggers make on the card.
 
 **libWrapper** 1.12.0 or newer is what lets the module catch damage before it lands. Without it, triggers that reduce or prevent damage cannot hold it, and drop to prompting once the damage has already been applied.
 
