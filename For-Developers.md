@@ -108,6 +108,73 @@ This is how a module with its own mechanics gets triggers to notice them. It col
 
 **It returns immediately unless the caller is the Primary Director**, the Director that Draw Steel: CTLib names for every Draw Steel module. That is deliberate: one client arbitrates, so dispatching from every client would produce duplicates. Call it on whichever client the event happened on and let the module decide.
 
+## Events only your module can see
+
+Some events have no detector in Triggers, so only another module can fire them. Until a module says it does, Triggers leaves trigger text that names one of them unread, and feature and ability lines that watch one stay **Later**.
+
+```js
+dst.provideEvent("OPPORTUNITY_ATTACK");
+```
+
+`OPPORTUNITY_ATTACK` is the only such event so far. After the call, the lines that wait on it are read again and derived abilities are rebuilt. Fire the event yourself with `dispatchTriggerEvent`. The API already exists in a `setup` hook, so call `provideEvent` there if you can. A call after `ready` also needs `clearParseCache()`, so triggered abilities are read again.
+
+## Abilities that change form
+
+Triggers cannot tell which abilities change a creature's form, so the Form Changes event (`FORM_CHANGES`) only fires for abilities a module lists:
+
+```js
+dst.registerFormChanges("my-module", [
+  { name: "Bear Shape", mode: "self" },
+  { dsid: "toad-curse", mode: "effect" },
+]);
+```
+
+Each entry names an ability by `name` or `dsid`. A name matches regardless of case and of a trailing part in brackets. `mode` says who changes form:
+
+| Mode | Who changes form |
+|---|---|
+| `self` (default) | The creature using the ability |
+| `targets` | Each creature it targets, or its user when it has no targets |
+| `effect` | Each creature that one of the ability's effects lands on |
+
+Calling it again with the same id replaces that module's list.
+
+## Free strikes
+
+| Call | Does |
+|---|---|
+| `freeStrike(actor, kind)` | Makes the creature's free strike. A creature that is not a hero uses its own free strike. A hero uses their Melee Free Strike or Ranged Free Strike ability: `kind` is `"melee"` or `"ranged"`, and with both available and no `kind`, the user is asked |
+| `offerFreeStrike({ striker, target, causeLabel, meta })` | Puts the striker's Melee Free Strike ability on the Trigger Stack, aimed at `target`, and returns the entry's id. Returns `null` when the striker has no Melee Free Strike ability or no target is given |
+
+`striker` is a token or an actor and `target` a token or token document. `causeLabel` is the entry's "what set it off" line, and `meta` is any data you want kept on the entry, which `getQueueMirror()` shows.
+
+### Free strike links in ability text
+
+`[[/freestrike]]` in an ability's text becomes a link that makes a free strike when clicked.
+
+```
+[[/freestrike melee by=target type=fire]]{the target makes a free strike}
+```
+
+| Option | Does |
+|---|---|
+| `melee` or `ranged` | Which free strike to make |
+| `by=target` | The ability's one target strikes, read from its chat message or else from the clicking user's targets. Without it, the ability's owner strikes |
+| `type=<damage type>` | Adds that damage type to the strike as a pill named after the ability. Needs Draw Steel: Combat Tools |
+| `{label}` | The link's text, "free strike" by default |
+
+When no striker can be found, the link uses the controlled token, then the user's character.
+
+## Once per round or turn
+
+A module can limit a triggered ability with a flag:
+
+```js
+await item.setFlag("draw-steel-triggers", "once", "round");
+```
+
+`"round"` or `"turn"` (`"encounter"` also works). Any use of the ability counts, from the stack or by hand, and it is not offered again until the next round or turn.
+
 ## Supplying a roll change when a trigger is used
 
 Some triggered abilities change the roll in a way only their own module knows, decided at the moment they are used. Register a provider for the ability's dsid and Triggers asks it when the trigger is used:
@@ -128,7 +195,7 @@ An ability with a provider holds the result of the triggering roll, like any rol
 | `bonus` | A flat bonus to the total |
 | `tierShift` | Moves the tier up or down |
 
-With Combat Tools 1.2.5 or newer, `diceTotal` and `autoTier` are added to the card as Combat Tools modifiers, so every other modifier and anything else that changes the tier still applies. A new base roll replaces the dice; an automatic tier outcome leaves them alone. When either is returned, the other fields are ignored. Without Combat Tools, and for the other fields, Triggers overrides the target's result directly.
+With Combat Tools 1.2.5 or newer, `diceTotal` and `autoTier` are added to the chat message as Combat Tools modifiers, so every other modifier and anything else that changes the tier still applies. A new base roll replaces the dice; an automatic tier outcome leaves them alone. When either is returned, the other fields are ignored. Without Combat Tools, and for the other fields, Triggers overrides the target's result directly.
 
 | Call | Does |
 |---|---|
@@ -174,7 +241,7 @@ Registering or removing a rule refreshes on its own. A rule that throws is logge
 
 ## Missing something?
 
-If Triggers doesn't offer something you need, say so in [Issues](https://github.com/TheGenieOfTheCode/draw-steel-triggers/issues). I'd rather hear what you need than build stuff nobody will use.
+If Triggers doesn't offer something you need, say so in [Issues](https://github.com/TheGenieOfTheCode/draw-steel-triggers/issues).
 
 ## Related Pages
 

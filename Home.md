@@ -10,7 +10,7 @@ It reads the trigger text already written on every ability. There is nothing to 
 
 **Offers.** The ability goes on the **Trigger Stack** with Use and Decline, in front of the person who owns it, not the Director.
 
-**Waits, where it matters.** A trigger that halves incoming damage is no use after the damage has landed. So the module holds the damage, the roll, the resolution or the forced movement until the decision is made, then applies the outcome.
+**Waits, where it matters.** A trigger that halves incoming damage is no use after the damage has landed. So the module holds the damage, the roll, the resolution, the forced movement or the fall until the decision is made, then applies the outcome.
 
 **Tracks.** It knows when a combatant has spent their triggered action and stops offering the ones they cannot use.
 

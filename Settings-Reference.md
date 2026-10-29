@@ -2,6 +2,8 @@
 
 Every setting Draw Steel: Triggers adds, in the order the settings window shows them. World settings apply to everyone and only the Director can change them; client settings are per person.
 
+The settings tab uses the same layout as the other Draw Steel modules. The book icon on a heading, and on some settings, opens the matching wiki page. A setting that needs another module shows that module's badge and is greyed out while it is not active: **Forced Movement Interrupts** needs Draw Steel: Combat Tools, and **Resources UI Sync** needs Draw Steel - Resources UI. A setting marked "only with" is greyed out while the setting above it is off.
+
 This page is generated from the module's code, so it always matches the version it was built from.
 
 ## General
@@ -34,7 +36,7 @@ This page is generated from the module's code, so it always matches the version 
 | Setting | Default | Scope | What it does |
 |---|---|---|---|
 | **Roll Lock** | On | World | Hold ability rolls while triggered abilities that could interrupt them wait for a Use or Decline decision. Only applies during combat. |
-| **Roll Lock Grace Period** | 15 | World | After Use is chosen, the held roll, damage or result resumes once the triggered ability posts, or after this many seconds if it never does. |
+| **Roll Lock Grace Period** | 15 | World | After Use is chosen, a held roll, held damage or held results go ahead once the triggered ability posts, or after this many seconds if it never does. |
 | **Post-Roll Resolution Holds** | On | World | When a creature has a trigger that answers a strike's roll, such as a retroactive bane, the strike's damage and effects wait on the stack until the trigger is decided. |
 | **Hold Every Post-Roll Trigger** | Off | World | Also hold the strike for triggers that do not change it, such as Ram's Defiance, so a creature can act before a killing blow lands. Off, those are offered without holding the strike. Triggers that change the strike always hold. |
 | **Free Strike Messages** | On | World | A monster's Free Strike posts its damage to chat as that monster, so it's applied from the chat message and triggers know who struck. |
@@ -69,7 +71,7 @@ This page is generated from the module's code, so it always matches the version 
 
 | Setting | Default | Scope | What it does |
 |---|---|---|---|
-| **Heroic Resource Gains** | Gain automatically | World | Heroic resource gains written in each hero's features, such as a Fury taking damage. Gain them automatically, or offer each one on the Trigger Stack for the player to use or decline. |
+| **Heroic Resource Gains** | Gain Automatically | World | Heroic resource gains written in each hero's features, such as a Fury taking damage. Gain them automatically, or offer each one on the Trigger Stack for the player to use or decline. |
 | **Resources UI Sync** | On | World | Mark each gain as used in Draw Steel - Resources UI, and let its undo button take a gain back. Works while Resources UI's combat tracking is on. |
 | **Resource Gains in the Trigger List** | On | Client | List each hero's heroic resource gains in the Trigger Stack's trigger list, so you can snooze them like any other trigger. |
 

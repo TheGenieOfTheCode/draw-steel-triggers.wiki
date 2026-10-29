@@ -13,6 +13,8 @@ Passive sentences ("While you are...", "As long as...") are not triggers, and ne
 
 Some lines read like triggers but are not, and a hand-checked list skips them. Lines about respites, downtime, montages, negotiations, projects or travel count as out of combat and are left alone too. Monster and retainer features are read the same way.
 
+Damage a line deals never sets off that same line, so a line that hurts several creatures, such as Bloodbound Band's Blood Debt, cannot set itself off again.
+
 ## The "Later" lines
 
 Some lines are real triggers the module cannot watch yet, such as opportunity attacks, teleports, summons and companions. Each is set aside on purpose with a note of what it waits on. A Later line gets no coin and is never offered, so play it by hand for now.
@@ -35,6 +37,8 @@ If the feature already exists on the actor as its own triggered ability, its lin
 
 With **Derived Trigger Abilities** on (the default), each trigger line becomes its own triggered ability on the actor, listed with the others and tagged *From* its source feature. These abilities follow their source: change the feature's text, level up into a new line, or remove the feature, and they update to match.
 
+A derived ability's flavor text is the italic flavor line at the top of its source item, when the item has one.
+
 **Edit one to correct it.** Change its trigger, effect or type and the ability is marked **Edited** and stops following its source. Its new trigger text is what the module watches from then on. A **Resync** link on the ability puts the source text back. Renaming it or changing its image does not count as an edit.
 
 **Delete one to ignore it.** The line is added to Ignored Features for everyone, and every Director gets a whispered message saying who deleted it. Remove it from that list to bring it back.
@@ -45,7 +49,7 @@ Turn the setting off and the derived abilities are hidden, and the lines go back
 
 ## Mandatory, optional and costless lines
 
-A line is **mandatory** when it uses no action and simply happens: "you gain a surge", not "you can shift 1 square". A line is **costless** when it does not spend a heroic resource.
+A line is **mandatory** when it uses no action and always happens: "you gain a surge", not "you can shift 1 square". A line is **costless** when it does not spend a heroic resource.
 
 Two settings decide what happens without asking:
 

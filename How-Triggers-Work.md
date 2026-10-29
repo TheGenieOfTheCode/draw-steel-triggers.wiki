@@ -20,7 +20,7 @@ In the event of novel phrasing, the badge next to the field will indicate the pa
 
 ## 2. Something happens, and it is matched
 
-The module watches the events it knows about. When one fires it checks every triggered ability from an active combatant for a clause that matches the event, the scope and the qualifiers, and whose owner still has a triggered action to spend.
+The module watches the events it knows about. When one fires it checks every triggered ability from an active combatant on the same scene for a clause that matches the event, the scope and the qualifiers, and whose owner still has a triggered action to spend.
 
 ## 3. It goes on the stack
 
@@ -36,7 +36,7 @@ Use resolves the ability and applies its effect to the thing that was held: the 
 
 One Director resolves the stack: the **Primary Director**, set in Draw Steel: CTLib's settings and shared by every Draw Steel module, so the same Director runs Combat Tools, Death Tracker and Triggers. The first Director to load claims the seat and it can be reassigned at any time.
 
-Every other Gamemaster is an assistant. They can still **use** a trigger their own creature owns; they simply do not arbitrate. This matters because two Directors both trying to resolve the same stack is what the setting exists to prevent.
+Every other Gamemaster is an assistant. They can still **use** a trigger their own creature owns; they do not arbitrate. This matters because two Directors both trying to resolve the same stack is what the setting exists to prevent.
 
 ## Related Pages
 

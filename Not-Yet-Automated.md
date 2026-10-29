@@ -1,6 +1,6 @@
 # Not Yet Automated
 
-This page is deliberately honest about the gaps. A trigger listed here is not broken; it is either recognised with nothing yet able to act on it, or understood only as a one-off.
+This page lists the gaps. A trigger listed here is recognised with nothing yet able to act on it, or understood only as a one-off.
 
 ## Recognised, not automated
 
@@ -37,11 +37,17 @@ Twenty-five abilities are handled this way, including the seven turn takers (Hes
 
 **Revisit.** The trigger is described but the description is known to be incomplete or uncertain, so it is flagged rather than trusted. These are abilities worth checking by hand at the table.
 
-**Bespoke effect.** The ability's effect is peculiar enough that automating it would get it wrong. The two Devilish abilities, Charm and Suggestion, make the striker roll a Presence test after the devil answers, and their effect depends on that test's tier: Charm picks a new target, halves the damage or adds a bane, and Suggestion charms, picks a new target or adds a bane. The module deliberately leaves the effect alone and only tells you the trigger fired.
+**Bespoke effect.** The ability's effect is peculiar enough that automating it would get it wrong. The two Devilish abilities, Charm and Suggestion, make the striker roll a Presence test after the devil answers, and their effect depends on that test's tier: Charm picks a new target, halves the damage or adds a bane, and Suggestion charms, picks a new target or adds a bane. The module leaves the effect alone and only tells you the trigger fired.
 
 ## Known gaps in what is automated
 
-**Reduce and redirect do not compose.** If two triggers act on the same forced movement, such as Repel reducing it and Lines of Force redirecting it, the redirect wins and the reduction is lost, whichever order they are used in. Use one per movement until this is fixed.
+**Form Changes needs a list.** Triggers does not know on its own which abilities change a creature's form. Another module supplies that list, and with none, `FORM_CHANGES` never fires.
+
+**Size Changes reads effects only.** `SIZE_CHANGES` fires when an effect that changes size is applied. A size typed straight onto the sheet does not count.
+
+**Whole-ability changes need a power roll.** A trigger that changes every target of the triggering ability only holds the ability after its power roll, against an ability with targets. Otherwise it is offered on the stack as an ordinary trigger, and a halving is made by hand.
+
+**Extra damage of another type needs Combat Tools.** A trigger that adds damage of a type the ability does not deal needs Draw Steel: Combat Tools 1.2.7 or newer.
 
 **Two Directors need a Primary.** One Director must hold the Primary Director seat, in Draw Steel: CTLib's settings. This is set automatically for the first to load, so it only matters if you reassign it.
 

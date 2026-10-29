@@ -2,6 +2,12 @@
 
 The stack is where triggers wait for an answer. Open it from the token controls with the layered icon, or click a trigger badge on a token.
 
+## The stack button
+
+The layered icon glows while the stack has anything on it, and shows a count of the triggers waiting for a decision. Things a trigger is holding, such as a roll or some damage, are not counted. Reduced motion stops the glow from pulsing.
+
+When a strike's damage and effects are held after its roll, its chat message shows **Triggers Pending**. Click that banner, or one of the held buttons, and the stack opens with the triggers holding it highlighted. Held damage and held forced movement buttons on a chat message do the same.
+
 ## Trigger badges
 
 When a token gets a trigger, a badge appears over it in its owner's colour. Click the badge and the stack opens at that entry and highlights it. With several triggers waiting on one token, the badge shows how many, and counts down as they are decided. It follows the token if the token moves, and disappears once all of its triggers are decided.
@@ -12,7 +18,7 @@ With badges on, the stack stays closed until you open it, so a new trigger never
 
 **Pending** entries are waiting for a decision. Each names the ability, its owner, and what set it off.
 
-**Held** entries are pending entries that are also holding something still: a roll, some damage, a resolution, or a forced movement. These are the ones worth answering quickly, because the table is waiting.
+**Held** entries are pending entries that are also holding something still: a roll, some damage, a resolution, a forced movement or a fall. These are the ones worth answering quickly, because the table is waiting.
 
 Everyone sees the entries they can act on. The Director sees all of them. The list scrolls when it runs long.
 
@@ -44,13 +50,15 @@ When a used trigger has already changed held damage, such as halving it, the res
 
 A forced movement that a trigger is holding shows **Triggers Pending** on its chat row, so nobody presses it twice while the stack decides. The row goes back to normal, or shows as applied, once the hold ends.
 
+A used trigger can take a moment to finish, for example while its owner picks a new target. Until it has, the held item stays on the stack marked as being resolved: a held forced movement until the move has landed, and a held strike until its new target is set.
+
 ## Player triggers go first
 
 Director triggers wait for the player triggers that came up at the same moment. Until those are decided, a Director entry from that moment is locked, and its tooltip says why. A Director trigger from a different moment is not held up. The Director can shift-click a locked Use to go anyway.
 
 ## Triggered more than once
 
-A trigger that fires several times at once, for example a Fury's Lines of Force answering a push that hit five creatures, appears once, not five times. Its entry offers **Target & Use** and shows the faces of every creature that set it off. Pick the one it answers, or press the dice beside the button (**Target Random**) to skip the picker and let chance decide. Everything it is not answering goes ahead untouched, and declining releases all of them.
+A trigger that fires several times at once, for example a Fury's Lines of Force answering a push that hit five creatures, appears once, not five times. Its entry offers **Target & Use** and shows the faces of every creature that set it off. Pick the one it answers, or press the dice beside the button (**Target Random**) to skip the picker and let chance decide. Everything it is not answering goes ahead untouched, and declining releases all of them. For a forced movement trigger, the movements it is not answering wait until its own movement has landed, then go ahead untouched.
 
 ## Minion groups
 

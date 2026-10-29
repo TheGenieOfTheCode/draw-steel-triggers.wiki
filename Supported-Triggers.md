@@ -13,7 +13,7 @@ The tier is what a triggered ability gets. A [feature line](Feature-Triggers) yo
 | `TURN_START` | chat reminder, or holds the turn change | A creature's turn begins |
 | `TURN_END` | chat reminder, or holds the turn change | A creature's turn ends |
 | `ROUND_START` | chat reminder | A new round begins |
-| `USES_ABILITY` | prompts on the stack | A creature uses an ability, filtered by keywords, cost, category, target count or whether it deals damage |
+| `USES_ABILITY` | prompts on the stack, or holds the resolution | A creature uses an ability, filtered by keywords, cost, category, target count or whether it deals damage. A trigger that changes the whole ability holds it (see [Trigger Effects](Trigger-Effects#changing-the-whole-ability)) |
 | `RESISTS_POTENCY` | chat reminder | A creature is targeted by an ability with a potency |
 | `TAKES_DAMAGE` | prompts on the stack | A creature takes damage |
 | `DEALS_DAMAGE` | prompts on the stack | A creature deals damage to somebody else |
@@ -31,9 +31,11 @@ The tier is what a triggered ability gets. A [feature line](Feature-Triggers) yo
 | `GAINS_TEMP_STAMINA` | chat reminder | A creature gains temporary Stamina |
 | `GAINS_SURGE` | chat reminder | A hero gains one or more surges |
 | `TELEPORTS` | chat reminder | A creature teleports, by a Combat Tools teleport or by moving with the teleport movement action |
+| `SIZE_CHANGES` | chat reminder | An effect that changes a creature's size is applied to it |
+| `FORM_CHANGES` | chat reminder | A creature changes its form, through an ability it uses or one used on it. Another module lists which abilities change form; with none listed, this never fires |
 | `MALICE_SPENT` | chat reminder | The Director spends Malice. The Malice set at the start of combat and cleared at its end does not count |
 | `HERO_TOKEN_EARNED` | chat reminder | The heroes earn a hero token |
-| `MOVES` | chat reminder | A creature moves through another creature's space, arrives adjacent to one, or enters the space where a creature fell (Death Grasp) |
+| `MOVES` | chat reminder | A creature moves through another creature's space, arrives adjacent to one, or enters the space where a creature fell (Death Grasp). Forced movement and Foundry's Displace action do not count |
 | `WOULD_TAKE_DAMAGE` | holds the damage | Damage is about to land and something can change it |
 | `TARGETED_BY_STRIKE` | locks the roll | A creature is targeted by a strike |
 | `TARGETED_BY_ABILITY` | locks the roll | A creature is targeted by an ability that is not a strike |
@@ -42,13 +44,15 @@ The tier is what a triggered ability gets. A [feature line](Feature-Triggers) yo
 | `POWER_ROLL_RESULT` | holds the resolution, or prompts on the stack | A power roll comes up on a tier the ability names |
 | `FORCE_MOVED` | holds the forced movement | A creature is pushed, pulled or slid |
 | `FORCE_MOVES` | holds the forced movement | A creature force moves something else |
-| `FALL_START` | holds the fall | A creature starts to fall (Combat Tools falls) |
+| `FALL_START` | holds the fall | A creature starts to fall (Combat Tools falls). A trigger worded "is force moved or falls" watches both |
 
 `POWER_ROLL_RESULT` covers a trigger that names an outcome outright, such as "obtains a tier 1 outcome". It can be asking about either side of the roll: Ram's Defiance asks about the creature being struck, while Courtesy Call and Wasn't Aiming For You ask about whoever made the roll. Which tier it lands in depends on the ability's effect, and is covered in [Automation Tiers](Automation-Tiers).
 
 `WOULD_TAKE_DAMAGE` is rarely written on an ability directly. It is what a `TAKES_DAMAGE` trigger is **upgraded to** when the ability's effect halves or blocks that damage, because the damage has to be caught before it lands rather than corrected afterwards. See [Trigger Effects](Trigger-Effects).
 
 A trigger written as "winded or dying" listens for both `WINDED` and `DYING`.
+
+Only creatures on the same scene as the creature that set off a trigger can answer it.
 
 ## Who dealt the damage
 

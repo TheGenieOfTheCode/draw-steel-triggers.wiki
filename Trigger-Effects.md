@@ -115,23 +115,53 @@ These change the triggering power roll, usually an edge or a bane. They need the
 
 ### After seeing the outcome
 
-A trigger whose effect says it is used after seeing the outcome of the roll does not lock the roll. The roll is made and its result is held instead, so the owner decides with the result in front of them.
+A trigger whose effect says it is used after seeing the outcome or result of the roll does not lock the roll, whether it watches the roll or the creature being targeted. The roll is made and its result is held instead, so the owner decides with the result in front of them.
+
+- A Spend in the trigger that halves the damage only halves it when the Spend is paid.
+- When the trigger gives the strike a new target, the strike's damage and effects stay held until the new target is set, so nothing lands on the old target in the meantime.
+
+### A bane on the strike that dealt the damage
+
+A trigger that holds incoming damage and adds an edge or bane to the strike that dealt it re-tiers that target's row on the strike's chat message. The held damage is taken back, the row takes the new tier, and the damage is dealt again at that tier. A halving from another trigger on the same damage carries over. This needs Draw Steel: Combat Tools 1.2.7 or newer.
 
 ### Roll changes supplied on use
 
-Another module can supply the roll change for one of its own triggered abilities at the moment it is used, such as a new base roll or an automatic tier outcome. The trigger holds the result like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When it is used, the change lands on the card as a modifier for the targets it affects: a new base roll replaces the dice total, and an automatic tier outcome sets the tier while leaving the dice alone. Anything else that shifts the tier still applies on top. This needs Draw Steel: Combat Tools 1.2.5 or newer.
+Another module can supply the roll change for one of its own triggered abilities at the moment it is used, such as a new base roll or an automatic tier outcome. The trigger holds the result like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When it is used, the change lands on the chat message as a modifier for the targets it affects: a new base roll replaces the dice total, and an automatic tier outcome sets the tier while leaving the dice alone. Anything else that shifts the tier still applies on top. This needs Draw Steel: Combat Tools 1.2.5 or newer.
 
 ## Potency changing
 
 Some triggers lower or raise the potency of the effects that come with the triggering damage, worded like "the potency of one effect associated with the damage is reduced by 1". Triggers reads that as **Change the Potency** and applies it as the held damage, or the held result of a strike, resolves.
 
-- The change lands on the triggering card as a potency modifier for that target, so Combat Tools shows it on the effect and checks the new potency.
-- A trigger that changes one effect asks its owner which one, when the card has more than one with a potency. A trigger that changes every effect needs no choice.
+- The change lands on the triggering chat message as a potency modifier for that target, so Combat Tools shows it on the effect and checks the new potency.
+- A trigger that changes one effect asks its owner which one, when the chat message has more than one with a potency. A trigger that changes every effect needs no choice.
+- A change by a characteristic, written as "your Reason score" or as the letter alone, such as "reduced by R", uses the owner's score.
 - When the change is worded as part of spending the trigger's heroic resource, it only happens if the spend was paid.
 
-The same goes for lines that change the potency of an ability as it is used, such as Blunted Will from the Censor's Judgement, Face the Storm and Null Field's Synaptic Break, and for lines that change the potency of effects aimed at a creature, such as Corven and Raden Growing Ferocity, Heat Drain and the Mummy Lord's Accursed Slam. The change lands on that ability's card for the creatures it affects. A line with no action applies on its own as the card is posted, and a triggered action applies when it is used from the stack.
+The same goes for lines that change the potency of an ability as it is used, such as Blunted Will from the Censor's Judgement, Face the Storm and Null Field's Synaptic Break, and for lines that change the potency of effects aimed at a creature, such as Corven and Raden Growing Ferocity, Heat Drain and the Mummy Lord's Accursed Slam. The change lands on that ability's chat message for the creatures it affects. A line with no action applies on its own as the chat message is posted, and a triggered action applies when it is used from the stack.
 
 This needs Draw Steel: Combat Tools 1.2.5 or newer.
+
+## Changing the whole ability
+
+Some triggers change every target of the ability that set them off, worded around "the triggering ability": all of its damage is halved, or all of its potencies are lowered. These watch the creature using the ability rather than a target.
+
+- After the ability's power roll, its damage and effects are held on the stack like a post-roll trigger, until the trigger is used or declined.
+- Using it adds the change to the ability's whole chat message: one halving for all of its damage, and a potency change for every target, including targets added later. Each target can still switch the change off.
+- A potency change by a characteristic, including the letter form such as "reduced by R", uses the owner's score. One worded as part of a Spend only happens when the Spend is paid.
+
+This needs **Post-Roll Resolution Holds** on and Draw Steel: Combat Tools 1.2.7 or newer. With the setting off, or when the ability has no power roll or no targets, the ability is not held: the trigger is offered on the stack like any other trigger, and a halving is made by hand.
+
+## Damage of another type
+
+A trigger that adds damage of a type the ability does not deal follows Combat Tools' **Extra Damage of Another Type** setting. With **Its Own Hit**, the bonus is its own damage row with that type's immunity and weakness. With **Converts the Damage**, the bonus joins the damage and turns all of it into that type. This needs Draw Steel: Combat Tools 1.2.7 or newer.
+
+## Halving the whole strike on a Spend
+
+A trigger whose Spend halves the damage "for all targets of the triggering strike" halves the strike once, when the Spend is paid. The halving goes on the whole chat message, and targets that already took their damage are dealt it again at the halved amount. This needs Draw Steel: Combat Tools 1.2.7 or newer.
+
+## Surges or extra damage for the triggering strike
+
+A trigger on dealing damage whose effect gives surges to use on the triggering strike, or extra damage for it, takes that strike's damage back when it is used after the damage landed. That target's damage on the strike's chat message goes back to unapplied, so the surges or extra damage can be added with the damage modifier and the damage applied again. When the damage has not been applied yet, nothing is taken back and the change is added before it lands. This needs Draw Steel: Combat Tools 1.2.7 or newer.
 
 ## Redirects
 
@@ -143,8 +173,21 @@ Eighteen abilities move a strike from one target to another. Five modes:
 | reflect | The strike goes back at the striker |
 | chooser | A creature is picked by hand |
 | swap | Owner becomes the target and the two switch places |
-| after | A card offers the retarget after the roll |
+| after | A chat message offers the retarget after the roll |
+
+When a creature is picked by hand, the picker only offers creatures the trigger's text allows:
+
+- "you or one ally" offers only the owner and their allies.
+- "within distance of the triggering ability" measures from the creature that used it.
+- "the new target must be within distance" uses the trigger's own distance, measured from its owner.
+- "able to be targeted by the triggering strike" offers only creatures that strike could target.
 
 ## Forced movement
 
 Forced movement made through Combat Tools is held before it starts, so a trigger can reduce it, add to it, or redirect it. See [Automation Tiers](Automation-Tiers).
+
+- A trigger worded "the forced movement distance gains a bonus equal to or is reduced by" asks its owner, when used, whether to increase or reduce the distance.
+- A trigger that raises or lowers the effective height of a fall asks the same way. A trigger on being force moved "or falls" also holds falls.
+- When a trigger answers one of several forced movements from the same ability, the others wait until its movement has landed.
+- Lines of Force asks whether to keep the original pull or slide or to push the new target instead. Its picker starts on the creature it answered: Enter keeps that creature, a click picks another. Picking yourself as the target of a push or pull ends the movement at 0 squares.
+- With Draw Steel: Combat Tools 1.2.7 or newer, Combat Tools' forced movement and fall chat messages name the triggers that changed them.

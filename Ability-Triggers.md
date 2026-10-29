@@ -40,6 +40,10 @@ When the line names "the target", "a target", or a creature "under this effect",
 
 When the line says "marked by you", "judged by you", or "you've marked", the creature it names must carry your mark or your judgement. That counts an effect from any of your abilities that applies it, and the judgement or mark Draw Steel: Combat Tools tracks for you. When the ability itself is the one that places the mark, the line is live as long as some creature carries it.
 
+## Taking the next turn
+
+An ability that says its target "can take their turn immediately after yours" gets an end of turn line. When your turn ends, the line holds the turn change and goes on the stack. Use it and the creature you targeted with that ability takes their turn now, if they haven't acted this round. When the ability had no target or more than one, you activate the right creature by hand. **Turn Interrupts** must be on for the hold.
+
 ## Areas and zones
 
 Lines about an area, zone, wall or aura are parked for now: they are not watched and do not become derived abilities. Placed areas need tracking that Triggers does not do yet, so they wait for a later update.
