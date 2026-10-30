@@ -8,7 +8,7 @@ Triggers looks through every feature and subclass on a hero for sentences that g
 
 Gains only run during a started encounter, and only for heroes in the combat tracker. A defeated hero gains nothing, with one exception: Drama keeps coming, because a Troubadour can still earn it after death.
 
-The events Triggers can watch include taking or dealing damage, becoming winded, dying or dead, forced movement, using an ability, regaining Stamina, gaining a condition, gaining temporary Stamina, gaining a surge, teleporting, changing size or form, the Director spending Malice, and rolling a natural 19 or 20 on a power roll. Some gains also check an extra detail before they fire:
+The events Triggers can watch include taking or dealing damage, becoming winded, dying or dead, forced movement, using an ability, regaining Stamina, gaining a condition, gaining temporary Stamina, gaining a surge, teleporting, changing size or form, the Director spending Malice, rolling a natural 19 or 20 or a natural 2 on a power roll, obtaining a tier outcome on a power roll, falling, and spending a Recovery. Some gains also check an extra detail before they fire:
 
 - the attacker or the damaged creature is judged or marked by you
 - the damage is not untyped or holy, or is one of the damage types the line names
@@ -17,8 +17,20 @@ The events Triggers can watch include taking or dealing damage, becoming winded,
 - the creature is within your line of effect
 - three or more heroes used an ability this turn
 - a hero died
-- a creature took more damage in a single turn than 5 + your level
+- a creature took more damage in a single turn than the number the line names + your level
 - the triggered action used imposes a bane, or halves or reduces damage
+- the creature is or is not a minion, or is a solo creature
+- the ability used targets an ally, or is Aid Attack or Hide
+- the creature is in the area of your Null Field
+- the damage came from a Villain action or an ability that costs Malice, or the Director spent Malice on that use
+- the hero fell the number of squares the line names, and not by their own move
+- the hero spent their last Recovery
+
+Hide is the one from Draw Steel: Combat Tools, which posts a message when it is used. Without it, a Trickery Conduit gains from Aid Attack only.
+
+The Null Field counts as up whenever you have the ability and are not dying, since it lasts until you end it. If you end it, snooze **Discipline from the Null Field** in the trigger list until you raise it again.
+
+Falls are the ones Draw Steel: Combat Tools resolves: the end of a push, pull or slide, a teleport that leaves a creature in the air, and its Fall macro. All of them count as unwilling. A fall shortened or stopped by a trigger counts the distance that is left.
 
 A gain line can watch several events at once, such as "you or a creature within 10 squares takes fire damage, or is made frightened". Any one of them grants the gain.
 
@@ -29,6 +41,8 @@ Distances in the text count too. A Conduit's "a creature within 10 squares" only
 The wording decides the limit. "Each combat round" or "each round" means once per combat round. "The first time" with no round mentioned means once per encounter. Anything else fires every time the event happens.
 
 If one feature raises another, as in "gain 2 instead of 1", the higher amount is used and the gain message says which feature raised it. Amounts written as dice, such as 1d3, are rolled.
+
+Some features add to other gains instead of granting their own. The Conduit's Blessed Domain adds 1 piety to every gain that comes from a domain. Melodrama's last choice adds 1 drama to one event you pick: open its trigger builder and choose the event under **Adds to**. Until an event is picked it adds nothing. The gain message names every feature that added to it.
 
 ## Markers in the feature text
 

@@ -4,7 +4,7 @@ The Trigger Builder shows you how Triggers read a trigger, and lets you correct 
 
 ## Opening it
 
-- **Triggered abilities.** On the ability's sheet, click the coin at the start of the trigger text. While you edit the sheet, the wrench button beside the Trigger field opens it too. This works for triggered abilities and Malice abilities.
+- **Triggered abilities.** On the ability's sheet, click the coin at the start of the trigger text. While you edit the sheet, the wrench button beside the Trigger field opens it too. This works for triggered abilities, Malice abilities and [derived trigger abilities](Feature-Triggers#derived-trigger-abilities).
 - **Feature lines.** A trigger line inside a feature's description carries its own coin. Click it to open the builder for that one line.
 - **Heroic resource gains.** A line that grants a heroic resource carries a resource token. Click it to open the builder for that gain.
 
@@ -72,7 +72,7 @@ For an ability, set **How Often** it can be used (no limit, or once per round) a
 
 For a feature line, you can rename it, turn it on or off, and choose what it **Uses**: a triggered action, a free triggered action or no action. **Never Use Automatically** keeps it waiting on the stack for a decision. **Limit** caps it per round, turn or encounter. **Prerequisites** set a minimum level and a minimum heroic resource held this turn. **Countdown** makes a used line wait until a count reaches 0.
 
-For a heroic resource gain, you can rename it, choose whether to gain it automatically, and set how often.
+For a heroic resource gain, you can rename it, choose whether to gain it automatically, and set how often. A line that adds to other gains, such as the Troubadour's Melodrama, opens on this tab alone; pick the gain it adds to under **Adds to**.
 
 ## Saving
 
