@@ -44,6 +44,8 @@ If one feature raises another, as in "gain 2 instead of 1", the higher amount is
 
 Some features add to other gains instead of granting their own. The Conduit's Blessed Domain adds 1 piety to every gain that comes from a domain. Melodrama's last choice adds 1 drama to one event you pick: open its trigger builder and choose the event under **Adds to**. Until an event is picked it adds nothing. The gain message names every feature that added to it.
 
+With [Draw Steel: Combat Tools'](https://github.com/TheGenieOfTheCode/draw-steel-combat-tools/wiki/Enhanced-Abilities#features-with-choices) enhanced Melodrama, there's nothing to set under **Adds to**. The picks made at level up are features on the sheet, the extra drama among them, and each one gains on its own.
+
 ## Markers in the feature text
 
 Each gain line in a feature's description gets a small heroic resource token in front of it. Hover it to see what Triggers makes of the line:

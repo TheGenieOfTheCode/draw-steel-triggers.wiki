@@ -195,7 +195,7 @@ An ability with a provider holds the result of the triggering roll, like any rol
 | `bonus` | A flat bonus to the total |
 | `tierShift` | Moves the tier up or down |
 
-With Combat Tools 1.2.5 or newer, `diceTotal` and `autoTier` are added to the chat message as Combat Tools modifiers, so every other modifier and anything else that changes the tier still applies. A new base roll replaces the dice; an automatic tier outcome leaves them alone. When either is returned, the other fields are ignored. Without Combat Tools, and for the other fields, Triggers overrides the target's result directly.
+With Combat Tools 1.2.5 or newer, `diceTotal` and `autoTier` are added to the chat message as Combat Tools modifiers, so every other modifier and anything else that changes the tier still applies. A new base roll replaces the dice; an automatic tier outcome leaves them alone. When either is returned, the other fields are ignored. Without Combat Tools, and for the other fields, Triggers overrides the target's result directly in Target Damage, on Draw Steel 1.1. On Draw Steel 1.2, the other fields also go on the target's section as Combat Tools modifiers, so a roll change there needs Combat Tools.
 
 | Call | Does |
 |---|---|

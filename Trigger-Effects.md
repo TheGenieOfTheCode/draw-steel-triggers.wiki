@@ -122,7 +122,7 @@ A trigger whose effect says it is used after seeing the outcome or result of the
 
 ### A bane on the strike that dealt the damage
 
-A trigger that holds incoming damage and adds an edge or bane to the strike that dealt it re-tiers that target's row on the strike's chat message. The held damage is taken back, the row takes the new tier, and the damage is dealt again at that tier. A halving from another trigger on the same damage carries over. This needs Draw Steel: Combat Tools 1.2.7 or newer.
+A trigger that holds incoming damage and adds an edge or bane to the strike that dealt it re-tiers that target's result on the strike's chat message. The held damage is taken back, the result takes the new tier, and the damage is dealt again at that tier. A halving from another trigger on the same damage carries over. This needs Draw Steel: Combat Tools 1.2.7 or newer.
 
 ### Roll changes supplied on use
 
@@ -154,6 +154,8 @@ This needs **Post-Roll Resolution Holds** on and Draw Steel: Combat Tools 1.2.7 
 ## Damage of another type
 
 A trigger that adds damage of a type the ability does not deal follows Combat Tools' **Extra Damage of Another Type** setting. With **Its Own Hit**, the bonus is its own damage row with that type's immunity and weakness. With **Converts the Damage**, the bonus joins the damage and turns all of it into that type. This needs Draw Steel: Combat Tools 1.2.7 or newer.
+
+On Draw Steel 1.2, **Its Own Hit** doesn't add the bonus to the chat message yet. A notification names the target and the damage, to apply by hand.
 
 ## Halving the whole strike on a Spend
 

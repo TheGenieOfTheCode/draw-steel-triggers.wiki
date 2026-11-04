@@ -47,7 +47,9 @@ Twenty-five abilities are handled this way, including the seven turn takers (Hes
 
 **Whole-ability changes need a power roll.** A trigger that changes every target of the triggering ability only holds the ability after its power roll, against an ability with targets. Otherwise it is offered on the stack as an ordinary trigger, and a halving is made by hand.
 
-**Extra damage of another type needs Combat Tools.** A trigger that adds damage of a type the ability does not deal needs Draw Steel: Combat Tools 1.2.7 or newer.
+**Extra damage of another type needs Combat Tools.** A trigger that adds damage of a type the ability does not deal needs Draw Steel: Combat Tools 1.2.7 or newer. On Draw Steel 1.2, with Combat Tools' **Extra Damage of Another Type** on **Its Own Hit**, the bonus is not added to the chat message yet: a notification names the target and the damage, to apply by hand.
+
+**Draw Steel 1.2 needs Combat Tools for chat message changes.** On 1.2, roll changes, potency changes, damage bonuses, halving the strike, re-tiering, take back and squad damage reach the chat message through Combat Tools. Without it, they are made by hand.
 
 **Two Directors need a Primary.** One Director must hold the Primary Director seat, in Draw Steel: CTLib's settings. This is set automatically for the first to load, so it only matters if you reassign it.
 
