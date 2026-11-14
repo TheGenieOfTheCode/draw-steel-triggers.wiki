@@ -2,6 +2,12 @@
 
 This page lists the gaps. A trigger listed here is recognised with nothing yet able to act on it, or understood only as a one-off.
 
+## The Track by Hand message
+
+When a combat starts, each player gets a whispered chat message listing the triggers and features of their heroes that Triggers doesn't remind them about, so nobody assumes it is all automated. The Director gets the same for every other combatant. A player with several combatants gets them all in one message, folded by combatant.
+
+It lists lines that are not automated yet, lines Triggers can't read, lines set aside for later, passive features, lines that are only partly automated, and abilities whose effect is played by hand. Where one of these reasons fits, a row says so: **Uses an Area**, **Needs a Choice Made in Play** or **Summons and Companions**. Turn it off with **Track by Hand Message** in the settings.
+
 ## Recognised, not automated
 
 The parser reads these two events correctly and scopes them properly. Nothing watches for them yet, so an ability using one shows **Not automated yet** on its badge with the clause named.
@@ -15,7 +21,7 @@ The parser reads these two events correctly and scopes them properly. Nothing wa
 
 ## Lines set aside for later
 
-Trigger lines in features and in other abilities' text can be marked **Later** when they need something the module cannot track yet, such as opportunity attacks, summons, companions or a placed area. A Later line gets no coin and is never offered, so play it by hand for now. See [Feature Triggers](Feature-Triggers#the-later-lines) and [Ability Triggers](Ability-Triggers#areas-and-zones).
+Trigger lines in features and in other abilities' text can be marked **Later** when they need something the module cannot track yet, such as opportunity attacks, summons, companions or a placed area. A Later line gets no coin and is never offered, so play it by hand for now. The Track by Hand message lists it at the start of each combat. See [Feature Triggers](Feature-Triggers#the-later-lines) and [Ability Triggers](Ability-Triggers#areas-and-zones).
 
 ## One-off events
 

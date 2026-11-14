@@ -37,7 +37,7 @@ If the feature already exists on the actor as its own triggered ability, its lin
 
 With **Derived Trigger Abilities** on (the default), each trigger line becomes its own triggered ability on the actor, listed with the others and tagged *From* its source feature. These abilities follow their source: change the feature's text, level up into a new line, or remove the feature, and they update to match.
 
-A derived ability's flavor text is the italic flavor line at the top of its source item, when the item has one.
+A derived ability's flavor text is the italic flavor line at the top of its source item, when the item has one. Its last line, **Derived**, links the feature or ability it comes from, so nobody mistakes it for an ability from the book.
 
 **Edit one to correct it.** Change its trigger, effect or type and the ability is marked **Edited** and stops following its source. Its new trigger text is what the module watches from then on. A **Resync** link on the ability puts the source text back. Renaming it or changing its image does not count as an edit.
 

@@ -64,6 +64,7 @@ This page is generated from the module's code, so it always matches the version 
 | &nbsp;&nbsp;↳ Link Derived Triggers in Chat (only with Derived Trigger Abilities on) | On | World | An ability's chat message shows each trigger that became its own ability as a link to it, instead of the trigger's full text. Abilities only. |
 | **Spend Consumables Automatically** | Off | World | Using a trigger from a consumable takes one from its stack straight away, instead of asking with a button. A consumable with none left stops triggering either way. |
 | **Feature Messages on Share** | On | World | Share on a feature, perk, ancestry trait or complication posts a message shaped like an ability, with buttons for its gains, damage, conditions and rolls. |
+| **Track by Hand Message** | On | World | When a combat starts, each player gets a whispered chat message listing what Triggers doesn't automate for their heroes. The Director gets the rest. See [Not Yet Automated](Not-Yet-Automated#the-track-by-hand-message). |
 | **Add Basic Malice Features** | On | World | Monsters that join a combat get Brutal Effectiveness and Malicious Strike on their sheet, the two Malice features every monster can use. |
 | **Ignored Features** | None | World | Features that never get feature triggers. Click a feature to stop ignoring it. The Ignore button in a feature's trigger builder adds to this list too. |
 
