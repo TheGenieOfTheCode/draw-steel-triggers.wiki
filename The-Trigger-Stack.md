@@ -2,6 +2,8 @@
 
 The stack is where triggers wait for an answer. Open it from the token controls with the layered icon, or click a trigger badge on a token.
 
+It opens beside the chat. Drag it anywhere and it stays there: when it grows past the bottom of the screen it moves up just enough, and goes back to your spot when it shrinks.
+
 ## The stack button
 
 The layered icon glows while the stack has anything on it, and shows a count of the triggers waiting for a decision. Things a trigger is holding, such as a roll or some damage, are not counted. Reduced motion stops the glow from pulsing.

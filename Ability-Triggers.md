@@ -72,7 +72,7 @@ With **Derived Trigger Abilities** on, each ability line becomes its own trigger
 
 A derived ability still follows its source line: it is only offered while that line is live. When the effect text says to use "this ability", or to mark or judge a new target, the derived ability links to a macro that uses the original ability.
 
-With **Link Derived Triggers in Chat** on, the original ability's chat message shows each derived trigger as a link instead of its full text.
+With **Link Derived Triggers in Chat** on, the original ability's chat message shows each derived trigger as a link instead of its full text. A line that opens with "Additionally" counts too, and a list of choices after a line ending in a colon moves into the link with it.
 
 ## Related Pages
 

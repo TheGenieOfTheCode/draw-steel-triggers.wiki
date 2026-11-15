@@ -62,6 +62,10 @@ These halve, reduce or block the triggering damage, so the damage is **held befo
 
 These change the triggering power roll, usually an edge or a bane. They need the roll to pause before it is made, which is the **lock** tier.
 
+When the roll goes ahead, it goes against the creatures it was held against, even if using a trigger meanwhile targeted someone else.
+
+A trigger that only negates a bane, such as **Master of Arms**, is offered only when the roll has a bane to negate: one from the system, or one Draw Steel: Combat Tools adds, such as Cover. Using it takes that bane away with a **−1 Bane** modifier where the bane is, rather than adding an edge.
+
 | Ability | Owner | Event | Trigger text |
 |---|---|---|---|
 | Is This What They Taught You? | [Ajax the Invincible](https://steelcompendium.io/compendium/main/Bestiary/Monsters/Monsters/Ajax%20the%20Invincible/Statblocks/Ajax%20the%20Invincible/) | MARKED | A creature within distance marks Ajax. |
