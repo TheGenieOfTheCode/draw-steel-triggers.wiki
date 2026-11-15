@@ -10,7 +10,7 @@ So the module marks those messages, and any module that wants to present them di
 message.getFlag("draw-steel-triggers", "automated"); // true, or undefined
 ```
 
-It is set once, by the Primary Director, when the ability's message arrives in chat following a use the stack resolved. It is never removed, and it is never set on a message the module only watched.
+It is set once, by the active Director, when the ability's message arrives in chat following a use the stack resolved. It is never removed, and it is never set on a message the module only watched.
 
 "Automated" means the module applied the ability's effect on its own. A trigger that produced a reminder rather than an effect is not automated and carries no flag, because that message is exactly the thing the reader needs.
 

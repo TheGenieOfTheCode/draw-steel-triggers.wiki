@@ -80,7 +80,7 @@ The grace period is also what releases a hold (a roll, damage or other result) i
 
 Players and assistant Directors can reload mid-decision: the stack comes back with its entries, the roll still locked, the damage still held.
 
-The stack itself lives on the Primary Director's client, so if that client reloads or crashes, the pending triggers go with it. Nothing is applied behind your back: when it loads again, any damage that was being held goes back to unapplied with its Apply button ready, and held forced movement rows can be pressed again. Apply them by hand once you've decided what the triggers would have done.
+The stack itself lives on the active Director's client, so if that client reloads or crashes, the pending triggers go with it. Nothing is applied behind your back: when it loads again, any damage that was being held goes back to unapplied with its Apply button ready, and held forced movement rows can be pressed again. Apply them by hand once you've decided what the triggers would have done.
 
 ## Clearing the stack
 
@@ -112,7 +112,7 @@ With Draw Steel: Combat Tools and its triggered action tracker on, Combat Tools'
 
 ## Who resolves it
 
-The **Primary Director** resolves the stack. Other Gamemasters are assistants: they can use a trigger their own creature owns, but arbitration belongs to one seat. See [How Triggers Work](How-Triggers-Work#who-arbitrates).
+The **active Director** resolves the stack, the highest-ranked Gamemaster online. Other Gamemasters are assistants: they can use a trigger their own creature owns, but arbitration belongs to one seat. See [How Triggers Work](How-Triggers-Work#who-arbitrates).
 
 ## Related Pages
 

@@ -106,7 +106,7 @@ dst.dispatchTriggerEvent({
 
 This is how a module with its own mechanics gets triggers to notice them. It collects matches, and depending on the event and the settings either prompts on the stack or posts reminders.
 
-**It returns immediately unless the caller is the Primary Director**, the Director that Draw Steel: CTLib names for every Draw Steel module. That is deliberate: one client arbitrates, so dispatching from every client would produce duplicates. Call it on whichever client the event happened on and let the module decide.
+**It returns immediately unless the caller is the active Director**, the Gamemaster Foundry puts in charge (`game.users.activeGM`), the same one every Draw Steel module uses. That is deliberate: one client arbitrates, so dispatching from every client would produce duplicates. Call it on whichever client the event happened on and let the module decide.
 
 ## Events only your module can see
 
@@ -185,7 +185,7 @@ dst.registerRollModProvider("my-homebrew-ability", async ({ item, actor, message
 });
 ```
 
-An ability with a provider holds the result of the triggering roll, like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When the hold resolves, Triggers calls the provider on the Primary Director's client with the used item, its owner, the triggering message's id and the token the trigger answered, if it answered one. Return `null` to change nothing.
+An ability with a provider holds the result of the triggering roll, like any roll modifying trigger, and its stack entry shows a **Changes the roll** chip. When the hold resolves, Triggers calls the provider on the active Director's client with the used item, its owner, the triggering message's id and the token the trigger answered, if it answered one. Return `null` to change nothing.
 
 | Field | Does |
 |---|---|

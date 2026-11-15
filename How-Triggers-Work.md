@@ -34,7 +34,7 @@ Use resolves the ability and applies its effect to the thing that was held: the 
 
 ## Who arbitrates
 
-One Director resolves the stack: the **Primary Director**, set in Draw Steel: CTLib's settings and shared by every Draw Steel module, so the same Director runs Combat Tools, Death Tracker and Triggers. The first Director to load claims the seat and it can be reassigned at any time.
+One Director resolves the stack: the **active Director**. Foundry picks them: the highest-ranked Gamemaster online, so a Gamemaster comes before an Assistant Gamemaster. Every Draw Steel module uses the same one, so the same Director runs Combat Tools, Death Tracker and Triggers.
 
 Every other Gamemaster is an assistant. They can still **use** a trigger their own creature owns; they do not arbitrate. This matters because two Directors both trying to resolve the same stack is what the setting exists to prevent.
 

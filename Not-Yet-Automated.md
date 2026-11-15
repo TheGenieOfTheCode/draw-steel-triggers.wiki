@@ -57,8 +57,6 @@ Twenty-five abilities are handled this way, including the seven turn takers (Hes
 
 **Draw Steel 1.2 needs Combat Tools for chat message changes.** On 1.2, roll changes, potency changes, damage bonuses, halving the strike, re-tiering, take back and squad damage reach the chat message through Combat Tools. Without it, they are made by hand.
 
-**Two Directors need a Primary.** One Director must hold the Primary Director seat, in Draw Steel: CTLib's settings. This is set automatically for the first to load, so it only matters if you reassign it.
-
 ## Manual override
 
 Any trigger the parser gets wrong or cannot read can be described by hand in [the trigger builder](The-Trigger-Builder): click the coin on the trigger text and give it the event and scope yourself. A manual description **always wins** over the parser, so it will not be undone by a later update, and the badge reports it as a manual override so you can tell at a glance which abilities carry one.

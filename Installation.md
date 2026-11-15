@@ -24,7 +24,7 @@ On Draw Steel 1.2, every change a trigger makes to an ability's chat message goe
 
 Nothing to set up. Every triggered ability already on a sheet is read as soon as the world loads, and new ones are read as they arrive.
 
-The first Director to load claims the **Primary Director** seat automatically. If your table has more than one Director, check that the right person holds it, in Draw Steel: CTLib's settings.
+If your table has more than one Director online, Foundry puts the highest-ranked one in charge: that Director resolves the Trigger Stack and runs the automation for every Draw Steel module.
 
 ## Checking it works
 
