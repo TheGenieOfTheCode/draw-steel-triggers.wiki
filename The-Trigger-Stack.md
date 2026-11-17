@@ -16,6 +16,8 @@ When a token gets a trigger, a badge appears over it in its owner's colour. Clic
 
 With badges on, the stack stays closed until you open it, so a new trigger never covers the map. Turn off **Badges Instead of Opening the Stack** to have the stack open itself as well, or turn off **Trigger Badges on Tokens** to go back to the stack opening itself with no badges. **Fade Trigger Badges** makes each badge fade a few seconds after it appears instead of staying. All three are per person.
 
+On a big map a badge can be off screen. Turn on **Pan to New Triggers** and the map pans to a new trigger you can decide: your own heroes' triggers as a player, the Director's as the Director. Triggers that appear together get one pan to the middle of them, and nothing moves if they are already on screen.
+
 ## Entries
 
 **Pending** entries are waiting for a decision. Each names the ability, its owner, and what set it off.
@@ -47,6 +49,8 @@ Player entries come first, then Director entries, then locked entries, so what c
 Declining is not the same as ignoring. A declined trigger releases its hold immediately, so declining promptly keeps play moving.
 
 An ability that targets **Self** is aimed at its owner while it's used, then whatever you had targeted comes back.
+
+Undoing a used trigger gives it back. Delete its chat message, or undo everything it applied (its damage, its effects and any forced movement), and its owner gets the triggered action back, along with a once per round or once per encounter use, while that round or encounter lasts. A **Trigger Use Undone** message says what came back. Applying it again spends them again.
 
 When a used trigger has already changed held damage, such as halving it, the result is applied straight away instead of opening the damage window. Turn off **Skip the Held Damage Window** to always confirm the final amount yourself.
 

@@ -21,7 +21,7 @@ The parser reads these two events correctly and scopes them properly. Nothing wa
 
 ## Lines set aside for later
 
-Trigger lines in features and in other abilities' text can be marked **Later** when they need something the module cannot track yet, such as opportunity attacks, summons, companions or a placed area. A Later line gets no coin and is never offered, so play it by hand for now. The Track by Hand message lists it at the start of each combat. See [Feature Triggers](Feature-Triggers#the-later-lines) and [Ability Triggers](Ability-Triggers#areas-and-zones).
+Trigger lines in features and in other abilities' text can be marked **Later** when they need something the module cannot track yet, such as opportunity attacks, the Summoner's Range or a placed area. A Later line gets no coin and is never offered, so play it by hand for now. The Track by Hand message lists it at the start of each combat. See [Feature Triggers](Feature-Triggers#the-later-lines) and [Ability Triggers](Ability-Triggers#areas-and-zones).
 
 ## One-off events
 

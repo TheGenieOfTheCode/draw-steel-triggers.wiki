@@ -30,6 +30,7 @@ This page is generated from the module's code, so it always matches the version 
 | **Trigger Badges on Tokens** | On | Client | When a token gets a trigger, a badge shows over it, with a count when more than one is waiting. Click it to open the Trigger Stack at that trigger. |
 | &nbsp;&nbsp;↳ Fade Trigger Badges (only with Trigger Badges on Tokens on) | Off | Client | Badges fade a few seconds after they appear. With this off, a badge stays on the token until its triggers are decided, counting down as they are. |
 | &nbsp;&nbsp;↳ Badges Instead of Opening the Stack (only with Trigger Badges on Tokens on) | On | Client | Let the badge tell you about a new trigger instead of opening the Trigger Stack. Turn this off to have the stack open itself too. |
+| Pan to New Triggers | Off | Client | When a trigger you can decide appears off screen, the map pans to its creature. Triggers that appear together get one pan to the middle of them. |
 
 ## Rolls and Strikes
 

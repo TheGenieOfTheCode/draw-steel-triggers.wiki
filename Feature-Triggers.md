@@ -17,7 +17,15 @@ Damage a line deals never sets off that same line, so a line that hurts several 
 
 ## The "Later" lines
 
-Some lines are real triggers the module cannot watch yet, such as opportunity attacks, teleports, summons and companions. Each is set aside on purpose with a note of what it waits on. A Later line gets no coin and is never offered, so play it by hand for now.
+Some lines are real triggers the module cannot watch yet, such as opportunity attacks, teleports, the Summoner's Range and a companion growing in size. Each is set aside on purpose with a note of what it waits on. A Later line gets no coin and is never offered, so play it by hand for now.
+
+## Companions and summons
+
+Triggers knows a hero's companion and which creatures an ability summoned, so lines about them fire:
+
+- **Your companion:** Ferocity and Unleash the Beast gain ferocity when a creature adjacent to your companion takes damage, Ride Along makes you take the same damage as your companion while you ride along, and There For Each Other comes up when you or your companion use The Pack Defends.
+- **Rampage:** whenever you or your companion spend ferocity, your companion gains that much rampage, and loses it at the end of the encounter. At 8 rampage your companion is rampaging: Feral Strike comes up on the Trigger Stack at the end of each of your turns, and you gain 2 surges for each ally it damages, 3 from 16 rampage at level 4. At 12, your companion gains the Rampage feature's damage immunity. At 16 (level 4), Feral Strike deals extra damage equal to their Intuition. Slake My Thirst in Blood gives 2 surges while your companion is rampaging. Growing in size at 20 and 24 rampage is played by hand.
+- **Summons:** a creature counts as summoned when an ability's summon placed it. With the enhanced versions from Draw Steel: Combat Tools, Cavalry Call comes up when one of its minions damages an enemy, and Summon Source of Earth when the Source is reduced to 0 Stamina.
 
 ## The coin
 
