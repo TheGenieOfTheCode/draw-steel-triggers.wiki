@@ -32,6 +32,8 @@ When the line speaks of "the target", only the creatures you targeted on that us
 
 When the ability applies an effect and the line names no particular creature, the line is live while that effect is active on anyone: you, a combatant, or a token on the scene. End the effect and the line goes quiet.
 
+Some abilities put a **tracker** on their user instead, an effect that marks the benefit as running, like the ones on Draw Steel: Combat Tools' enhanced Tactician abilities. Then the tracker decides: every line of the ability is live while the tracker is active on you, and only then. A tracker takes the place of the record of a use, and never counts as a mark or as the ability's effect on a creature.
+
 ### While the creature carries the effect
 
 When the line names "the target", "a target", or a creature "under this effect", the creature in question must carry the ability's effect. That is the creature the event happened to, the creature that was damaged, or the targets of the ability that set it off.
